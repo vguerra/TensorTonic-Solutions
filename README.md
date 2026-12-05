@@ -97,6 +97,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | ZeRO Memory per Worker |  | https://www.tensortonic.com/projects/distributed-training/dist-zero-memory |
 | Attend with a KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention |
 | Plan One Continuous Batching Step |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-plan-batch-step |
+| Plan Activation Checkpoints |  | https://www.tensortonic.com/projects/memory-efficient-training/mem-checkpoint-plan |
 | Count the Memory of Model States |  | https://www.tensortonic.com/projects/memory-efficient-training/mem-training-memory |
 | Estimate the Activation Memory of a Transformer |  | https://www.tensortonic.com/projects/memory-efficient-training/mem-transformer-activations |
 | Tokenization | Build a word-level Transformer tokenizer with fixed special-token IDs, sorted vocabulary entries, encoding, and decoding. | https://www.tensortonic.com/research/transformer/transformers-tokenization |
