@@ -89,6 +89,15 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Tiled Transpose | Implement tiled matrix transpose in Triton by swapping load and store strides with masked boundary tiles. | https://www.tensortonic.com/problems/triton-transpose |
 | Vector Addition | Implement elementwise vector addition in Triton with contiguous program tiles and safe masking for partial tails. | https://www.tensortonic.com/problems/triton-vector-addition |
 | Vectorized Vector Add | Implement vector addition in Triton with larger per-program tiles to reduce launch overhead while masking the final tail. | https://www.tensortonic.com/problems/triton-vectorized-load |
+| Bytes on the Wire: Ring or Parameter Server |  | https://www.tensortonic.com/projects/distributed-training/dist-all-reduce-cost |
+| The DiLoCo Outer Step |  | https://www.tensortonic.com/projects/distributed-training/dist-diloco-outer-step |
+| Schedule a Pipeline and Measure the Bubble |  | https://www.tensortonic.com/projects/distributed-training/dist-pipeline-schedule |
+| Simulate Ring All-Reduce |  | https://www.tensortonic.com/projects/distributed-training/dist-ring-all-reduce |
+| Split an MLP with Tensor Parallelism |  | https://www.tensortonic.com/projects/distributed-training/dist-tensor-parallel-mlp |
+| ZeRO Memory per Worker |  | https://www.tensortonic.com/projects/distributed-training/dist-zero-memory |
+| Attend with a KV Cache |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention |
+| Plan One Continuous Batching Step |  | https://www.tensortonic.com/projects/llm-serving-scheduler/serve-plan-batch-step |
+| Count the Memory of Model States |  | https://www.tensortonic.com/projects/memory-efficient-training/mem-training-memory |
 | Tokenization | Build a word-level Transformer tokenizer with fixed special-token IDs, sorted vocabulary entries, encoding, and decoding. | https://www.tensortonic.com/research/transformer/transformers-tokenization |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/vguerra)
